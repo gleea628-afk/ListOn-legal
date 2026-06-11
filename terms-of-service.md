@@ -10,7 +10,7 @@
 ## 第1条（適用）
 
 1. 本規約は、本アプリの利用に関する当方とユーザーとの間の一切の関係に適用されます。
-2. 当方が本アプリ内、または https://gleea628-afk.github.io/liston-legal/terms-of-service.html に掲載する追加規定等は、本規約の一部を構成するものとします。
+2. 当方が本アプリ内、または https://gleea628-afk.github.io/ListOn-legal/terms-of-service.html に掲載する追加規定等は、本規約の一部を構成するものとします。
 3. 本規約の内容と追加規定等の内容が異なる場合は、追加規定等が優先されるものとします。
 4. 本アプリの利用にあたり、本規約のほか、App Store 等のプラットフォーム提供者（Apple Inc. 等）が定める利用条件も適用される場合があります。
 
@@ -119,7 +119,7 @@ Pro 版を提供する場合は、次のとおりとします。
 ## 第12条（規約の変更）
 
 1. 当方は、必要と判断した場合（Pro 版の提供開始、料金変更、機能変更等を含む）、本規約を変更することができます。
-2. 変更後の本規約は、本アプリ内、または https://gleea628-afk.github.io/liston-legal/terms-of-service.html に掲載した時点から効力を生じます。
+2. 変更後の本規約は、本アプリ内、または https://gleea628-afk.github.io/ListOn-legal/terms-of-service.html に掲載した時点から効力を生じます。
 3. 変更後にユーザーが本アプリを利用した場合、変更後の本規約に同意したものとみなします。
 
 ---
@@ -155,4 +155,4 @@ Pro 版を提供する場合は、次のとおりとします。
 
 ## 関連文書
 
-- **プライバシーポリシー**: https://gleea628-afk.github.io/liston-legal/privacy-policy.html
+- **プライバシーポリシー**: https://gleea628-afk.github.io/ListOn-legal/privacy-policy.html
