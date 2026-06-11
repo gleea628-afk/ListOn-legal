@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー — ListOn</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <header>
+    <a href="index.html">← ListOn</a>
+    <h1>プライバシーポリシー</h1>
+  </header>
+  <main>
+    <div class="card">
+      <div id="content" class="loading">読み込み中…</div>
+    </div>
+    <footer>
+      <p><a href="privacy-policy.md">Markdown 原文</a></p>
+    </footer>
+  </main>
+  <script>
+    fetch('privacy-policy.md')
+      .then((r) => {
+        if (!r.ok) throw new Error('failed');
+        return r.text();
+      })
+      .then((md) => {
+        document.getElementById('content').innerHTML = marked.parse(md);
+        document.getElementById('content').classList.remove('loading');
+      })
+      .catch(() => {
+        document.getElementById('content').innerHTML =
+          '<p class="error">文書を読み込めませんでした。</p>';
+      });
+  </script>
+</body>
+</html>
